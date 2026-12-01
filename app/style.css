@@ -26,6 +26,115 @@ body {
     color: #2D3748;
 }
 
+.nav-link {
+    display: inline-flex;
+    align-items: center;
+    position: relative;
+    padding-right: 0.25rem;
+    padding-left: 0.25rem;
+    text-decoration: none;
+    transition: color 180ms ease;
+}
+
+.nav-label {
+    display: inline-block;
+    pointer-events: none;
+    transform-origin: center;
+}
+
+.mobile-menu {
+    background-color: #F4F8FC;
+    max-height: 0;
+    overflow: hidden;
+    padding-top: 0;
+    padding-bottom: 0;
+    border-bottom-color: transparent;
+    opacity: 0;
+    transform: translateY(-0.5rem);
+    transition: max-height 240ms ease, padding 240ms ease, opacity 180ms ease,
+        transform 240ms ease, border-color 240ms ease;
+}
+
+.mobile-menu.is-open {
+    max-height: 24rem;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    border-bottom-color: #f1f5f9;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.nav-link::after {
+    position: absolute;
+    right: 0.5rem;
+    bottom: 0.15rem;
+    left: 0.5rem;
+    height: 2px;
+    border-radius: 9999px;
+    background: #1DA19B;
+    content: "";
+    transform: scaleX(0);
+    transform-origin: center;
+    transition: transform 180ms ease;
+}
+
+.nav-link:hover::after,
+.nav-link:focus-visible::after,
+.nav-link[aria-current="location"]::after {
+    transform: scaleX(1);
+}
+
+.nav-link[aria-current="location"] {
+    color: #1DA19B;
+    font-weight: 600;
+}
+
+.nav-link:hover .nav-label,
+.nav-link:focus-visible .nav-label,
+.nav-link[aria-current="location"] .nav-label {
+    transform: scale(1.05);
+}
+
+.mobile-nav-link {
+    border-left: 3px solid transparent;
+    padding: 0.35rem 0 0.35rem 0.75rem;
+    transition: color 180ms ease, border-color 180ms ease;
+}
+
+.mobile-nav-link[aria-current="location"] {
+    border-left-color: #1DA19B;
+    color: #1DA19B;
+    font-weight: 600;
+}
+
+.mobile-nav-link:hover,
+.mobile-nav-link:focus-visible {
+    color: #1DA19B;
+}
+
+.mobile-nav-label {
+    display: inline-block;
+    pointer-events: none;
+    transition: transform 180ms ease;
+    transform-origin: left center;
+}
+
+.mobile-nav-link:hover .mobile-nav-label,
+.mobile-nav-link:focus-visible .mobile-nav-label,
+.mobile-nav-link[aria-current="location"] .mobile-nav-label {
+    transform: scale(1.03);
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .nav-link::after,
+    .nav-label,
+    .mobile-nav-link,
+    .mobile-menu {
+        transition: none;
+    }
+}
+
 h1,
 h2,
 h3,

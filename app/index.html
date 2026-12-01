@@ -45,11 +45,11 @@
 
                 <!-- Nav desktop -->
                 <nav class="hidden lg:flex items-center gap-6 font-medium text-sm text-navy-light">
-                    <a href="#presentation" class="hover:text-teal transition-colors py-2">Présentation</a>
-                    <a href="#philosophie" class="hover:text-teal transition-colors py-2">Philosophie</a>
-                    <a href="#services" class="hover:text-teal transition-colors py-2">Services</a>
-                    <a href="#pourquoi" class="hover:text-teal transition-colors py-2">Pourquoi Nous ?</a>
-                    <a href="#technologie" class="hover:text-teal transition-colors py-2">Silae & Coffre-Fort</a>
+                    <a href="#presentation" class="nav-link hover:text-teal transition-colors py-2"><span class="nav-label">Présentation</span></a>
+                    <a href="#philosophie" class="nav-link hover:text-teal transition-colors py-2"><span class="nav-label">Philosophie</span></a>
+                    <a href="#services" class="nav-link hover:text-teal transition-colors py-2"><span class="nav-label">Services</span></a>
+                    <a href="#pourquoi" class="nav-link hover:text-teal transition-colors py-2"><span class="nav-label">Pourquoi Nous ?</span></a>
+                    <a href="#technologie" class="nav-link hover:text-teal transition-colors py-2"><span class="nav-label">Silae & Coffre-Fort</span></a>
                 </nav>
 
                 <!-- CTA Button -->
@@ -61,7 +61,7 @@
                 </div>
 
                 <!-- Mobile menu button -->
-                <button id="mobile-menu-btn" aria-label="Menu Mobile"
+                <button id="mobile-menu-btn" aria-label="Menu Mobile" aria-controls="mobile-menu" aria-expanded="false"
                     class="lg:hidden p-2 rounded-lg text-navy hover:bg-slate-100 transition-colors">
                     <i class="fa-solid fa-bars text-2xl"></i>
                 </button>
@@ -69,12 +69,12 @@
         </div>
 
         <!-- Mobile Menu -->
-        <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-slate-100 px-6 py-4 space-y-3">
-            <a href="#presentation" class="block font-medium text-slate-700 hover:text-teal">Présentation</a>
-            <a href="#philosophie" class="block font-medium text-slate-700 hover:text-teal">Philosophie</a>
-            <a href="#services" class="block font-medium text-slate-700 hover:text-teal">Services</a>
-            <a href="#pourquoi" class="block font-medium text-slate-700 hover:text-teal">Pourquoi Nous ?</a>
-            <a href="#technologie" class="block font-medium text-slate-700 hover:text-teal">Silae & Coffre-Fort</a>
+        <div id="mobile-menu" class="mobile-menu lg:hidden border-b border-slate-100 px-6 space-y-3" aria-hidden="true" inert>
+            <a href="#presentation" class="mobile-nav-link block font-medium text-slate-700 hover:text-teal"><span class="mobile-nav-label">Présentation</span></a>
+            <a href="#philosophie" class="mobile-nav-link block font-medium text-slate-700 hover:text-teal"><span class="mobile-nav-label">Philosophie</span></a>
+            <a href="#services" class="mobile-nav-link block font-medium text-slate-700 hover:text-teal"><span class="mobile-nav-label">Services</span></a>
+            <a href="#pourquoi" class="mobile-nav-link block font-medium text-slate-700 hover:text-teal"><span class="mobile-nav-label">Pourquoi Nous ?</span></a>
+            <a href="#technologie" class="mobile-nav-link block font-medium text-slate-700 hover:text-teal"><span class="mobile-nav-label">Silae & Coffre-Fort</span></a>
             <a href="#contact"
                 class="block w-full text-center bg-coral text-white font-semibold px-5 py-2.5 rounded-full shadow-md">Contactez-nous</a>
         </div>

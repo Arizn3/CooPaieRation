@@ -3,15 +3,54 @@ const menuBtn = document.getElementById('mobile-menu-btn');
 const mobileMenu = document.getElementById('mobile-menu');
 
 menuBtn.addEventListener('click', () => {
-    mobileMenu.classList.toggle('hidden');
+    setMobileMenuOpen(menuBtn.getAttribute('aria-expanded') !== 'true');
 });
+
+function setMobileMenuOpen(isOpen) {
+    mobileMenu.classList.toggle('is-open', isOpen);
+    mobileMenu.setAttribute('aria-hidden', String(!isOpen));
+    mobileMenu.inert = !isOpen;
+    menuBtn.setAttribute('aria-expanded', String(isOpen));
+}
 
 // Close mobile menu on link click
 document.querySelectorAll('#mobile-menu a').forEach(link => {
     link.addEventListener('click', () => {
-        mobileMenu.classList.add('hidden');
+        setMobileMenuOpen(false);
     });
 });
+
+// Highlight the navigation link for the section currently near the top of the page.
+const navigationLinks = document.querySelectorAll('.nav-link, .mobile-nav-link');
+const navigationTargets = [...new Set([...navigationLinks].map(link => link.getAttribute('href')))]
+    .map(href => document.querySelector(href))
+    .filter(Boolean);
+
+function updateActiveNavigation() {
+    const activationLine = 120;
+    let activeTarget = null;
+
+    for (const target of navigationTargets) {
+        if (target.getBoundingClientRect().top <= activationLine) {
+            activeTarget = target;
+        } else {
+            break;
+        }
+    }
+
+    navigationLinks.forEach(link => {
+        const isActive = activeTarget && link.getAttribute('href') === `#${activeTarget.id}`;
+        if (isActive) {
+            link.setAttribute('aria-current', 'location');
+        } else {
+            link.removeAttribute('aria-current');
+        }
+    });
+}
+
+window.addEventListener('scroll', updateActiveNavigation, { passive: true });
+window.addEventListener('resize', updateActiveNavigation);
+updateActiveNavigation();
 
 // Handle Contact Form Submission
 function handleFormSubmit(e) {
