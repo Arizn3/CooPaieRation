@@ -111,8 +111,18 @@
 
                         <p
                             class="text-lg sm:text-xl text-slate-300 max-w-2xl font-light leading-relaxed mx-auto lg:mx-0">
-                            <span class="sm:hidden">Votre paie et vos démarches RH, accompagnées avec rigueur et proximité.</span>
-                            <span class="hidden sm:inline">Découvrez un accompagnement humain, rigoureux et 100 % adapté à vos besoins.</span>
+                            <span class="sr-only">
+                                <span class="sm:hidden">Votre paie et vos démarches RH, accompagnées avec rigueur et proximité.</span>
+                                <span class="hidden sm:inline">Découvrez un accompagnement humain, rigoureux et 100 % adapté à vos besoins.</span>
+                            </span>
+                            <span class="grid sm:hidden" aria-hidden="true">
+                                <span class="invisible col-start-1 row-start-1">Votre paie et vos démarches RH, accompagnées avec rigueur et proximité.</span>
+                                <span class="col-start-1 row-start-1" data-typewriter>Votre paie et vos démarches RH, accompagnées avec rigueur et proximité.</span>
+                            </span>
+                            <span class="hidden sm:grid" aria-hidden="true">
+                                <span class="invisible col-start-1 row-start-1">Découvrez un accompagnement humain, rigoureux et 100 % adapté à vos besoins.</span>
+                                <span class="col-start-1 row-start-1" data-typewriter>Découvrez un accompagnement humain, rigoureux et 100 % adapté à vos besoins.</span>
+                            </span>
                         </p>
 
                         <div class="pt-4 flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
@@ -131,7 +141,7 @@
                     <div class="lg:col-span-5 relative">
                         <div class="relative mx-auto max-w-md lg:max-w-none">
                             <div
-                                class="bg-navy-light/80 p-8 rounded-3xl border border-white/10 shadow-2xl backdrop-blur-md">
+                                class="hero-partner-card bg-navy-light/80 p-8 rounded-3xl border border-white/10 shadow-2xl backdrop-blur-md">
                                 <div class="flex items-center justify-between pb-6 border-b border-white/10">
                                     <div class="flex items-center gap-3">
                                         <div
@@ -877,7 +887,7 @@
                 </div>
             </div>
 
-            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-4">
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400 gap-4">
                 <p>&copy; 2026 Notre Coo-Paie-Ration. Tous droits réservés.</p>
                 <div class="flex gap-4">
                     <a href="#" class="hover:underline">Mentions Légales</a>
