@@ -130,8 +130,13 @@ body {
     .nav-link::after,
     .nav-label,
     .mobile-nav-link,
-    .mobile-menu {
+    .mobile-menu,
+    .philosophy-card {
         transition: none;
+    }
+
+    .philosophy-card:hover {
+        transform: none;
     }
 }
 
@@ -158,6 +163,17 @@ h6 {
 
 .puzzle-card:hover {
     transform: translateY(-6px);
+}
+
+.philosophy-card {
+    box-shadow: 0 3px 8px rgb(11 37 69 / 8%);
+    transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease,
+        background-color 180ms ease;
+}
+
+.philosophy-card:hover {
+    box-shadow: 0 1px 3px rgb(11 37 69 / 10%);
+    transform: translateY(2px);
 }
 
 /* Custom shape accents */
