@@ -31,33 +31,35 @@ body {
     100% {
         border-color: rgb(255 255 255 / 10%);
         outline-color: transparent;
-        box-shadow: 0 25px 50px -12px rgb(0 0 0 / 25%);
+        box-shadow: 0 25px 50px -12px rgb(0 0 0 / 25%), 0 0 20px rgb(255 255 255 / 13%);
     }
 
-    22.5% {
+    18%,
+    38% {
         border-color: #2EC4B6;
         outline-color: rgb(46 196 182 / 28%);
-        box-shadow: 0 25px 50px -12px rgb(0 0 0 / 25%), 0 0 28px rgb(46 196 182 / 30%);
+        box-shadow: 0 25px 50px -12px rgb(0 0 0 / 25%), 0 0 28px rgb(46 196 182 / 35%);
     }
 
-    39%,
-    64% {
+    51.2%,
+    71.2% {
         border-color: rgb(255 255 255 / 85%);
         outline-color: rgb(46 196 182 / 18%);
-        box-shadow: 0 25px 50px -12px rgb(0 0 0 / 25%), 0 0 28px rgb(255 255 255 / 23%);
+        box-shadow: 0 25px 50px -12px rgb(0 0 0 / 25%), 0 0 28px rgb(255 255 255 / 28%);
     }
 
-    76% {
+    80.8% {
         border-color: rgb(255 255 255 / 55%);
         outline-color: rgb(46 196 182 / 8%);
-        box-shadow: 0 25px 50px -12px rgb(0 0 0 / 25%), 0 0 20px rgb(255 255 255 / 13%);
+        box-shadow: 0 25px 50px -12px rgb(0 0 0 / 25%), 0 0 20px rgb(255 255 255 / 18%);
     }
 }
 
 .hero-partner-card {
     outline: 2px solid transparent;
     outline-offset: 1px;
-    animation: hero-partner-glow 4s ease-in-out 1;
+    box-shadow: 0 25px 50px -12px rgb(0 0 0 / 25%), 0 0 20px rgb(255 255 255 / 13%);
+    animation: hero-partner-glow 5s ease-in-out 1;
 }
 
 .nav-link {
