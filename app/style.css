@@ -176,9 +176,6 @@ body {
         animation: none;
     }
 
-    .philosophy-card:hover {
-        transform: none;
-    }
 }
 
 h1,
@@ -206,15 +203,40 @@ h6 {
     transform: translateY(-6px);
 }
 
-.philosophy-card {
-    box-shadow: 0 3px 8px rgb(11 37 69 / 8%);
-    transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease,
-        background-color 180ms ease;
+.tech-card {
+    transition: transform 300ms ease, box-shadow 300ms ease, border-color 300ms ease;
 }
 
-.philosophy-card:hover {
-    box-shadow: 0 1px 3px rgb(11 37 69 / 10%);
-    transform: translateY(2px);
+.tech-card:hover {
+    transform: translateY(-5px);
+}
+
+.tech-card-silae:hover {
+    box-shadow: 0 28px 40px rgb(0 0 0 / 35%), 0 0 22px rgb(46 196 182 / 12%);
+}
+
+.tech-card-vault:hover {
+    box-shadow: 0 28px 40px rgb(0 0 0 / 35%), 0 0 22px rgb(255 107 107 / 12%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .tech-card {
+        transition: none;
+    }
+
+    .tech-card:hover {
+        transform: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .philosophy-card {
+        transition: none;
+    }
+
+    .philosophy-card:hover {
+        transform: none;
+    }
 }
 
 /* Custom shape accents */
