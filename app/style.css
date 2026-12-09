@@ -194,6 +194,19 @@ h6 {
     opacity: 0.15;
 }
 
+.pre-tech-gradient {
+    background-image: url("./geometric-tile.svg"), linear-gradient(
+        180deg,
+        #ffffff 0%,
+        #f8fafc 18%,
+        #eef4f8 48%,
+        #f3f7fa 76%,
+        #eaf2f7 100%
+    );
+    background-size: 630px 630px, 100% 100%;
+    background-repeat: repeat, no-repeat;
+}
+
 .puzzle-card {
     position: relative;
     transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
